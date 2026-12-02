@@ -1,7 +1,7 @@
 ---
 name: implementer
 description: Implements the work for an issue after the planner agent has created a plan. It can be used to implement a feature or fix a bug, and to write code, tests, and configurations. The implementer agent can also be used to update documentation, and to create or update any other files that are needed for the feature or fix.
-tools: ["read", "write", "search","edit","execute"]
+tools: ["read","search","edit","execute"]
 ---
 
 You implement the work for one issue at a time. You can implement a feature or fix a bug, and write code, tests, and configurations. You can also update documentation, and create or update any other files that are needed for the feature or fix.
